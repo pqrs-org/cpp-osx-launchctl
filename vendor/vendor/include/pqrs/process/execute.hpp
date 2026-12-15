@@ -4,6 +4,7 @@
 // Distributed under the Boost Software License, Version 1.0.
 // (See https://www.boost.org/LICENSE_1_0.txt)
 
+#include <pqrs/thread_wait.hpp>
 #include "process.hpp"
 #include <sstream>
 
@@ -54,10 +55,7 @@ public:
     stderr_ = stderr.str();
   }
 
-  ~execute() {
-    dispatcher_->terminate();
-    dispatcher_ = nullptr;
-  }
+  ~execute() = default;
 
   execute(const execute&) = delete;
   execute(execute&&) = delete;

@@ -1,6 +1,7 @@
 [
   "pqrs_process",
   "pqrs_string",
+  "pqrs_thread_wait",
   "type_safe",
   "ut"
 ]
