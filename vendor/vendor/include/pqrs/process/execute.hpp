@@ -4,8 +4,8 @@
 // Distributed under the Boost Software License, Version 1.0.
 // (See https://www.boost.org/LICENSE_1_0.txt)
 
-#include <pqrs/thread_wait.hpp>
 #include "process.hpp"
+#include <pqrs/thread_wait.hpp>
 #include <sstream>
 
 namespace pqrs::process {
